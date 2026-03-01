@@ -1,6 +1,6 @@
 # LuaRex LP Toolkit
 
-Scripts for liquidity provisioning on [LuaRex](https://luarex.com).
+Scripts for liquidity provisioning on [LuaRex](https://luarex.com/earn/overview).
 
 ## Strategies
 
