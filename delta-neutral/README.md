@@ -1,6 +1,8 @@
 # LuaRex Delta-Neutral LP Script
 
 > **BETA** — This script is under active development. Expect frequent changes and improvements.
+>
+> The underlying smart contracts have not yet been formally audited. Use at your own risk and avoid depositing more than you can afford to lose.
 
 Automated market-making bot for [LuaRex](https://luarex.com) orderbooks on Base. Places and manages multi-level limit orders on-chain while hedging exposure on a perpetual exchange to stay delta-neutral.
 
